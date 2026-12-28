@@ -1,0 +1,7 @@
+#!/usr/bin/env sh
+SCRIPT_DIR="$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)"
+ENTRY="$SCRIPT_DIR/oo.js"
+if command -v cygpath >/dev/null 2>&1; then
+  ENTRY="$(cygpath -w "$ENTRY")"
+fi
+exec node "$ENTRY" "$@"

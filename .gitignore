@@ -1,0 +1,5 @@
+test/
+.~lock.*
+node_modules/
+token
+token.js

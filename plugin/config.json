@@ -1,0 +1,54 @@
+{
+  "name": "OO Bridge",
+  "nameLocale": {
+    "zh": "OO Bridge"
+  },
+  "guid": "asc.{DBDCD94B-3EFB-49DF-9AB5-579A33112000}",
+  "version": "0.1.0",
+  "minVersion": "8.2.0",
+  "variations": [
+    {
+      "description": "Local HTTP bridge for reading and editing open Word documents.",
+      "descriptionLocale": {
+        "zh": "本地 HTTP 桥接插件，用于实时读取和修改已打开的 Word 文档。"
+      },
+      "url": "index.html",
+      "icons": [
+        "resources/icon.png",
+        "resources/icon@2x.png"
+      ],
+      "icons2": [
+        {
+          "style": "light",
+          "100%": {
+            "normal": "resources/icon.png"
+          },
+          "200%": {
+            "normal": "resources/icon@2x.png"
+          }
+        },
+        {
+          "style": "dark",
+          "100%": {
+            "normal": "resources/icon.png"
+          },
+          "200%": {
+            "normal": "resources/icon@2x.png"
+          }
+        }
+      ],
+      "isViewer": false,
+      "EditorsSupport": [
+        "word"
+      ],
+      "type": "background",
+      "autostart": true,
+      "isVisual": false,
+      "isModal": false,
+      "isInsideMode": false,
+      "initDataType": "none",
+      "isUpdateOleOnResize": false,
+      "buttons": []
+    }
+  ]
+}

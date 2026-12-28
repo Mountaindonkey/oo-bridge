@@ -1,0 +1,3 @@
+bridge/bin/oo text eol=lf
+bridge/bin/oo.js text eol=lf
+*.png binary

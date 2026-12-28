@@ -1,0 +1,17 @@
+{
+  "name": "oo-bridge",
+  "version": "1.0.0",
+  "description": "Local HTTP bridge and CLI for ONLYOFFICE Desktop Editors live document editing",
+  "type": "module",
+  "bin": {
+    "oo": "./bin/oo.js"
+  },
+  "scripts": {
+    "start": "node ./bin/oo.js serve",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "private": true
+}
