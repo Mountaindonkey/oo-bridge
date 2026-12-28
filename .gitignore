@@ -3,3 +3,4 @@ test/
 node_modules/
 token
 token.js
+SPEC.md
